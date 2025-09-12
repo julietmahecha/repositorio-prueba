@@ -13,3 +13,6 @@ suma = numero_uno + numero_dos
 
 resta = numero_uno - numero_dos
 
+division = numero_uno / numero_dos
+
+
