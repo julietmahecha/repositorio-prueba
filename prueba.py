@@ -11,3 +11,5 @@ numero_dos = 6
 
 suma = numero_uno + numero_dos
 
+resta = numero_uno - numero_dos
+
